@@ -1,5 +1,7 @@
 # Nexus - Self-Adaptive Game Engine
 
+**Live site:** https://nexus-rust-theta.vercel.app
+
 **AI that generates personalized educational video games in Phaser (HTML5) based on what students are struggling with.**
 
 Students learn better through play, but creating custom educational games takes months. Nexus uses 8 specialized AI agents to analyze a student's learning gaps and autonomously generate a complete, playable web game in minutes. Type "I don't understand photosynthesis" and get a custom puzzle game that teaches the concept through interactive gameplay.
@@ -34,21 +36,12 @@ Nexus is a multi-agent AI system that generates complete educational video games
 
 ##  Key Features
 - Fully autonomous game generation (no human intervention)
-- Playable .exe or WebGL builds in minutes
+- Playable in any web browser immediately
 - Adaptive difficulty based on student performance
 - Multi-genre support (puzzles, platformers, simulations, etc.)
 - Works for any educational concept (math, science, history, languages)
 - Real-time learning analytics
 - Progressive level design that scaffolds learning
 
-## 🎯 Key Features
-- ✅ Fully autonomous game generation (no human intervention)
-- ✅ Playable in any web browser immediately
-- ✅ Adaptive difficulty based on student performance
-- ✅ Multi-genre support (puzzles, platformers, simulations, etc.)
-- ✅ Works for any educational concept (math, science, history, languages)
-- ✅ Real-time learning analytics
-- ✅ Progressive level design that scaffolds learning
->>>>>>> 1dd5c11 (Switch engine from Unity to Phaser (HTML5))
-
+##  Example
 A student struggles with photosynthesis. They input this into Nexus. Within 3 minutes, they're playing "Photosynthesis Factory" - a puzzle game where they build chloroplast factories, connect water/CO2/light inputs, and produce glucose. The game teaches light reactions (Level 1), dark reactions (Level 2), and the full cycle (Level 3). After 15 minutes of play, analytics show 85% concept retention. The system suggests learning cellular respiration next (the reverse process).
